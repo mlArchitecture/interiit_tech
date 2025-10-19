@@ -78,8 +78,8 @@ app.post('/api/login',async (req,res)=>{
 
 })
 
-app.get('/', (req, res) => {
-    return res.send('Hello World!');
+app.get('/main', (req, res) => {
+    res.send('Hello World!');
 });
 
 app.listen(port, () => {
