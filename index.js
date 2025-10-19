@@ -79,7 +79,7 @@ app.post('/api/login',async (req,res)=>{
 })
 
 app.get('/', (req, res) => {
-    res.send('Hello World!');
+    return res.send('Hello World!');
 });
 
 app.listen(port, () => {
